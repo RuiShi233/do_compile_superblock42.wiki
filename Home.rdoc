@@ -11,8 +11,8 @@
     "#include <stdlib.h>"
     "#include <memory.h>"
     "#include <string.h>"
-    ((*((*"#include <time.h>"*))*))
-    ((*((*"#include""C:\\Users\\32914\\Downloads\\jsonc.c"""*))*))
+    "#include <time.h>"
+    "#include""C:\\Users\\32914\\Downloads\\jsonc.c"""
     "#include ""machine.h"" "
     "#include ""scicos.h"" "
     "#include ""scicos_malloc.h"" "
@@ -53,9 +53,9 @@ mputl([""
     ""
     "  double t     = get_scicos_time();"
     "  int    phase = get_phase_simulation();"
-   ((*((*"clock_t start,end;"*))*))
-    ((*((*"double total;"*))*))
-    ((*((*"start=clock();"*))*))
+"clock_t start,end;"
+ "double total;"
+"start=clock();"
     ""
     "  int kf = 0;"
     "  int i = 0;"
@@ -120,9 +120,9 @@ mputl([""
     "    }"
     "    scicos_free(block_"+rdnom+");"
     "  }"
-    ((*((*"end=clock();"*))*))
-    ((*((*"total=(double)(end-start)/CLOCKS_PER_SEC;"*))*))
-    ((*((*"jsonc(total);"*))*))
+  "end=clock();"
+"total=(double)(end-start)/CLOCKS_PER_SEC;"
+"jsonc(total);"
     ""], fd);
 
 
@@ -166,14 +166,19 @@ rmdir "Release"
 del "Release\*.obj"  
 The system cannot find the file specified.  
 del libUntitled__31623_PM_gateway.c 
+
 Could Not Find C:\Users\32914\Desktop\test\9\libUntitled__31623_PM_gateway.c 
 del libUntitled__31623_PM.def    
+
 Could Not Find C:\Users\32914\Desktop\test\9\libUntitled__31623_PM.def                 
 del libUntitled__31623_PM.dll        
+
 Could Not Find C:\Users\32914\Desktop\test\9\libUntitled__31623_PM.dll                 
 del libUntitled__31623_PM.exp            
+
 Could Not Find C:\Users\32914\Desktop\test\9\libUntitled__31623_PM.exp                 
 del libUntitled__31623_PM.lib  
+
 Could Not Find C:\Users\32914\Desktop\test\9\libUntitled__31623_PM.lib                 
 ------------- Compile file Untitled__31623_PM.c --------------                         
 IF NOT EXIST  Release mkdir Release       

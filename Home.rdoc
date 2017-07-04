@@ -1,4 +1,4 @@
-1> First change in do_compile_superblock42
+1> First change in do_compile_superblock42(add time.h and jsonc.c）
 
  mputl(["/*"
     "**    SCILAB Computational function"
@@ -25,7 +25,7 @@
     "#endif"], fd);
 
 
-2> Second change in do_compile_superblco42
+2> Second change in do_compile_superblco42(add clock_t start,end, double total)
 
 
 mputl([""
@@ -63,7 +63,7 @@ mputl([""
     ""
 
 
-3>Third change in do_compile_superblock42
+3>Third change in do_compile_superblock42(add jsonc function and get result of 'total')
 
 
     mputl([""
@@ -126,7 +126,7 @@ mputl([""
     ""], fd);
 
 
-4> jsonc.c
+4> jsonc.c(jsonc program)
 
 #include<stdio.h>
 #include<stdlib.h>

@@ -133,7 +133,6 @@ mputl([""
 #include<string.h>
 #include"C:\\Users\\32914\\Desktop\\cJSON-master\\cJSON.h"
 #include"C:\\Users\\32914\\Desktop\\cJSON-master\\cJSON.c"
-
 int jsonc(int total_t)
 {
         cJSON *json = cJSON_CreateObject();
@@ -152,14 +151,14 @@ int jsonc(int total_t)
 
 
 exec('C:\Program Files\scilab-5.5.2\modules\scicos\macros\scicos_scicos\do_compile_superblock42.sci', -1)
-    Generate a loader file
-   Generate a Makefile
-   Running the Makefile
-   Compilation of Untitled__31623_PM.c
-   Compilation of Untitled__31623_PM_void_io.c
-   Compilation of Untitled__31623_PM_Cblocks.c
-   Building shared library (be patient)
-  del *.bak                                    
+Generate a loader file
+Generate a Makefile
+Running the Makefile
+Compilation of Untitled__31623_PM.c
+Compilation of Untitled__31623_PM_void_io.c
+Compilation of Untitled__31623_PM_Cblocks.c
+Building shared library (be patient)
+del *.bak                                    
 Could Not Find C:\Users\32914\Desktop\test\9\..bakdel "Release\*.obj" 
 Could Not Find C:\Users\32914\Desktop\test\9\Release\*.obj  
 rmdir "Release"
@@ -203,18 +202,14 @@ cl -D__MSC__ -DFORDLL -DWIN32 -c -DSTRICT -D_CRT_SECURE_NO_DEPRECATE -D__MAKEFIL
 Untitled__31623_PM.c    
 Untitled__31623_PM.c                          
 C:\\Users\\32914\\Downloads\\jsonc.c(17) : err C2143: Syntaxfehler: Es fehlt ';' vor !------>missing ;'Typ'                                    
-C:\\Users\\32914\\Downloads\\jsonc.c(19) : error C2275: 'FILE': Ungültige Verwendung dieses Typs als Ausdruck         
-                                                                   ------->invalid use of this type       
-C:\Program Files\Microsoft Visual Stud!io 10.0\VC\include\stdio.h(66): Siehe Deklaration von 'FILE'                       
-                                                                       ------>look at deceleration of FILE
-C:\\Users\\32914\\Downloads\\jsonc.c(19) : error C2065: 'fp': nichtdeklarierter Bezeichner
-                                                                       ------->no deceleare                                      
+C:\\Users\\32914\\Downloads\\jsonc.c(19) : error C2275: 'FILE': Ungültige Verwendung dieses Typs als Ausdruck 
+------->invalid use of this type       
+C:\Program Files\Microsoft Visual Stud!io 10.0\VC\include\stdio.h(66): Siehe Deklaration von 'FILE'------>look at
+deceleration of FILE
+C:\\Users\\32914\\Downloads\\jsonc.c(19) : error C2065: 'fp': nichtdeklarierter Bezeichner------->no deceleare                                      
 C:\\Users\\32914\\Downloads\\jsonc.c(20) : error C2065: 'buf': nichtdeklarierter Bezeichner                                     
 C:\\Users\\32914\\Downloads\\jsonc.c(20) : warning C4022: 'fwrite': Zeigertyp für übergebenen Parameter 1 stimmt nicht mit 
-                                                                   dem deklarierten Zeigertyp überein
-                                                                 ---->Pointer type for passed parameter 1 does not 
-                                                                       match the declared pointer type
-                                                                           
+dem deklarierten Zeigertyp überein---->Pointer type for passed parameter 1 does not match the declared pointer type
 C:\\Users\\32914\\Downloads\\jsonc.c(20) : error C2065: 'buf': nichtdeklarierter Bezeichner                                     
 C:\\Users\\32914\\Downloads\\jsonc.c(20) : warning C4047: 'Funktion': Anzahl der Dereferenzierungen bei 'const char *' und 'int' unterschiedlich            
 C:\\Users\\32914\\Downloads\\jsonc.c(20) : warning C4024: 'strlen': Unterschiedliche Typen für formalen und übergebenen 
@@ -236,17 +231,15 @@ Untitled__31623_PM.c(79) : error C2143: Syntaxfehler: Es fehlt ';' vor 'Typ'
 Untitled__31623_PM.c(80) : error C2143: Syntax fehler: Es fehlt ';' vor 'Typ'           
 Untitled__31623_PM.c(81) : error C2143: Syntaxfehler: Es fehlt ';' vor 'Typ'           
 Untitled__31623_PM.c(82) : error C2143: Syntaxfehler: Es fehlt ';' vor 'Typ'           
-Untitled__31623_PM.c(83) : error C2275: 'scicos_block': Ungültige Verwendung dieses Typs als Ausdruck                          
-C:\PROGRA~1\SCILAB~1.2\modules\scicos_blocks\includes\scicos_block4.h(86): Siehe Deklaration von 'scicos_block'         Untitled__31623_PM.c(83) : error C2065: 'block_Untitled__31623_PM': nichtdeklarierter Bezeichner                               
+Untitled__31623_PM.c(83) : error C2275: 'scicos_block': Ungültige Verwendung dieses Typs als Ausdruck                          C:\PROGRA~1\SCILAB~1.2\modules\scicos_blocks\includes\scicos_block4.h(86): Siehe Deklaration von 'scicos_block'         Untitled__31623_PM.c(83) : error C2065: 'block_Untitled__31623_PM': nichtdeklarierter Bezeichner                               
 Untitled__31623_PM.c(89) : error C2065: 'Untitled__31623_PM_block_outtbptr': nichtdeklarierter Bezeichner                      
 Untitled__31623_PM.c(89) : warning C4047: '=':Anzahl der Dereferenzierungen bei 'int' und 'void **' unterschiedlich            
 Untitled__31623_PM.c(92) : error C2065: 'block_Untitled__31623_PM': nichtdeklarierter Bezeichner                                
-Untitled__31623_PM.c(92) : warning C4047: '=':
-Anzahl der Dereferenzierungen bei 'int' 
-und 'scicos_block *' unterschiedlich     
+Untitled__31623_PM.c(92) : warning C4047: '=':Anzahl der Dereferenzierungen bei 'int' und 'scicos_block *' unterschiedlich     
 Untitled__31623_PM.c(95) : error C2065: 'Untitled__31623_PM_block_outtbptr': nichtdeklarierter Bezeichner                      
 Untitled__31623_PM.c(95) : error C2100: Ungültige Dereferenzierung.                    
-Untitled__31623_PM.c(95) : warning C4022: 'memcpy': Zeigertyp für übergebenen Parameter1 stimmt nicht mit dem deklarierten Zeigertyp überein                            
+Untitled__31623_PM.c(95) : warning C4022: 'memcpy': Zeigertyp für übergebenen Parameter1 stimmt nicht mit dem deklarierten 
+                                           Zeigertyp überein                            
 Untitled__31623_PM.c(98) : error C2065: 'reentryflag': nichtdeklarierter Bezeichner    
 Untitled__31623_PM.c(98) : warning C4047: '=':Anzahl der Dereferenzierungen bei 'int' und 'int *' unterschiedlich              
 Untitled__31623_PM.c(99) : error C2065: 'reentryflag': nichtdeklarierter Bezeichner    
@@ -262,57 +255,57 @@ Untitled__31623_PM.c(104) : error C2109: Indexerfordert ein Array oder einen Zei
 Untitled__31623_PM.c(104) : error C2065: 'Untitled__31623_PM_block_outtbptr': nichtdeklarierter Bezeichner                     
 Untitled__31623_PM.c(104) : error C2109: Indexerfordert ein Array oder einen Zeigertyp
 Untitled__31623_PM.c(105) : error C2065: 'block_Untitled__31623_PM': nichtdeklarierter Bezeichner                              
-Untitled__31623_PM.c(105) : error C2109: Indexerfordert ein Array oder einen Zeigertyp!
+Untitled__31623_PM.c(105) : error C2109: Indexerfordert ein Array oder einen Zeigertyp
 Untitled__31623_PM.c(106) : error C2065: 'block_Untitled__31623_PM': nichtdeklarierter Bezeichner                               
 Untitled__31623_PM.c(106) : error C2109: Indexerfordert ein Array oder einen Zeigertyp
 Untitled__31623_PM.c(107) : error C2065: 'block_Untitled__31623_PM': nichtdeklarierter Bezeichner                              
-Untitled__31623_PM.c(107) : error C2109: Indexerfordert ein Array oder einen Zeigertyp!
+Untitled__31623_PM.c(107) : error C2109: Indexerfordert ein Array oder einen Zeigertyp
 Untitled__31623_PM.c(108) : error C2065: 'block_Untitled__31623_PM': nichtdeklarierter Bezeichner                               
-Untitled__31623_PM.c(108) : error C2109: Indexerfordert ein Array oder einen Zeigertyp!
+Untitled__31623_PM.c(108) : error C2109: Indexerfordert ein Array oder einen Zeigertyp
 Untitled__31623_PM.c(109) : error C2065: 'block_Untitled__31623_PM': nichtdeklarierter Bezeichner                              
-Untitled__31623_PM.c(109) : error C2109: Index erfordert ein Array oder einen Zeigertyp!
+Untitled__31623_PM.c(109) : error C2109: Index erfordert ein Array oder einen Zeigerty
 Untitled__31623_PM.c(110) : error C2065: 'block_Untitled__31623_PM': nichtdeklarierter Bezeichner                              
-Untitled__31623_PM.c(110) : error C2109: Indexerfordert ein Array oder einen Zeigertyp!
+Untitled__31623_PM.c(110) : error C2109: Indexerfordert ein Array oder einen Zeigertyp
 Untitled__31623_PM.c(113) : error C2065: 'block_Untitled__31623_PM': nichtdeklarierter  Bezeichner                               
-Untitled__31623_PM.c(113) : error C2109: Indexerfordert ein Array oder einen Zeigertyp!
+Untitled__31623_PM.c(113) : error C2109: Indexerfordert ein Array oder einen Zeigertyp
 Untitled__31623_PM.c(113) : error C2065: 'Untitled__31623_PM_block_outtbptr': nichtdeklarierter Bezeichner                      
-Untitled__31623_PM.c(113) : error C2109: Indexerfordert ein Array oder einen Zeigertyp!
+Untitled__31623_PM.c(113) : error C2109: Indexerfordert ein Array oder einen Zeigertyp
 Untitled__31623_PM.c(114) : error C2065: 'block_Untitled__31623_PM': nichtdeklarierter Bezeichner                               
 Untitled__31623_PM.c(114) : error C2109: Indexerfordert ein Array oder einen Zeigertyp
 Untitled__31623_PM.c(115) : error C2065: 'block_Untitled__31623_PM': nichtdeklarierter Bezeichner                               
-Untitled__31623_PM.c(115) : error C2109: Indexerfordert ein Array oder einen Zeigertyp!
+Untitled__31623_PM.c(115) : error C2109: Indexerfordert ein Array oder einen Zeigertyp
 Untitled__31623_PM.c(116) : error C2065: 'block_Untitled__31623_PM': nichtdeklarierter Bezeichner                               
-Untitled__31623_PM.c(116) : error C2109: Indexerfordert ein Array oder einen Zeigertyp!
+Untitled__31623_PM.c(116) : error C2109: Indexerfordert ein Array oder einen Zeigertyp
 Untitled__31623_PM.c(117) : error C2065: 'block_Untitled__31623_PM': nichtdeklarierter Bezeichner                               
-Untitled__31623_PM.c(117) : error C2109: Indexerfordert ein Array oder einen Zeigertyp!
+Untitled__31623_PM.c(117) : error C2109: Indexerfordert ein Array oder einen Zeigertyp
 Untitled__31623_PM.c(118) : error C2065: 'block_Untitled__31623_PM': nichtdeklarierter Bezeichner                               
-Untitled__31623_PM.c(118) : error C2109: Indexerfordert ein Array oder einen Zeigertyp!
+Untitled__31623_PM.c(118) : error C2109: Indexerfordert ein Array oder einen Zeigertyp
 Untitled__31623_PM.c(121) : error C2065: 'block_Untitled__31623_PM': nichtdeklarierter Bezeichner                               
-Untitled__31623_PM.c(121) : error C2109: Indexerfordert ein Array oder einen Zeigertyp!
+Untitled__31623_PM.c(121) : error C2109: Indexerfordert ein Array oder einen Zeigertyp
 Untitled__31623_PM.c(121) : error C2065: 'Untitled__31623_PM_block_outtbptr': nichtdeklarierter Bezeichner                      
-Untitled__31623_PM.c(121) : error C2109: Indexerfordert ein Array oder einen Zeigertyp!
+Untitled__31623_PM.c(121) : error C2109: Indexerfordert ein Array oder einen Zeigertyp
 Untitled__31623_PM.c(122) : error C2065: 'block_Untitled__31623_PM': nichtdeklarierter Bezeichner                               
-Untitled__31623_PM.c(122) : error C2109: Indexerfordert ein Array oder einen Zeigertyp!
+Untitled__31623_PM.c(122) : error C2109: Indexerfordert ein Array oder einen Zeigertyp
 Untitled__31623_PM.c(123) : error C2065: 'block_Untitled__31623_PM': nichtdeklarierter Bezeichner                               
 Untitled__31623_PM.c(123) : error C2109: Indexerfordert ein Array oder einen Zeigertyp
 Untitled__31623_PM.c(124) : error C2065: 'bloc!k_Untitled__31623_PM': nichtdeklarierter Bezeichner                               
-Untitled__31623_PM.c(124) : error C2109: Index erfordert ein Array oder einen Zeigertyp!
+Untitled__31623_PM.c(124) : error C2109: Index erfordert ein Array oder einen Zeigertyp
 Untitled__31623_PM.c(125) : error C2065: 'block_Untitled__31623_PM': nichtdeklarierter Bezeichner                               
-Untitled__31623_PM.c(125) : error C2109: Indexerfordert ein Array oder einen Zeigertyp!
+Untitled__31623_PM.c(125) : error C2109: Indexerfordert ein Array oder einen Zeigertyp
 Untitled__31623_PM.c(126) : error C2065: 'block_Untitled__31623_PM': nichtdeklarierter Bezeichner                               
-Untitled__31623_PM.c(126) : error C2109: Index!erfordert ein Array oder einen Zeigertyp!
-Untitled__31623_PM.c(129) : error C2065: 'block_Untitled__31623_PM': nichtdeklarierter !Bezeichner                               
+Untitled__31623_PM.c(126) : error C2109: Index!erfordert ein Array oder einen Zeigertyp
+Untitled__31623_PM.c(129) : error C2065: 'block_Untitled__31623_PM': nichtdeklarierter Bezeichner                               
 Untitled__31623_PM.c(129) : error C2109: Indexerfordert ein Array oder einen Zeigertyp
 Untitled__31623_PM.c(130) : error C2065: 'block_Untitled__31623_PM': nichtdeklarierter Bezeichner                               
-Untitled__31623_PM.c(130) : error C2109: Indexerfordert ein Array oder einen Zeigertyp!
+Untitled__31623_PM.c(130) : error C2109: Indexerfordert ein Array oder einen Zeigertyp
 Untitled__31623_PM.c(131) : error C2065: 'block_Untitled__31623_PM': nichtdeklarierter Bezeichner                               
-Untitled__31623_PM.c(131) : error C2109: Indexerfordert ein Array oder einen Zeigertyp!
+Untitled__31623_PM.c(131) : error C2109: Indexerfordert ein Array oder einen Zeigertyp
 Untitled__31623_PM.c(132) : error C2065: 'block_Untitled__31623_PM': nichtdeklarierter Bezeichner                               
-Untitled__31623_PM.c(132) : error C2109: Indexerfordert ein Array oder einen Zeigertyp!
+Untitled__31623_PM.c(132) : error C2109: Indexerfordert ein Array oder einen Zeigertyp
 Untitled__31623_PM.c(133) : error C2065: 'block_Untitled__31623_PM': nichtdeklarierter Bezeichner                              
-Untitled__31623_PM.c(133) : error C2109: Indexerfordert ein Array oder einen Zeigertyp!
+Untitled__31623_PM.c(133) : error C2109: Indexerfordert ein Array oder einen Zeigertyp
 Untitled__31623_PM.c(141) : error C2065: 'block_Untitled__31623_PM': nichtdeklarierter Bezeichner                               
-Untitled__31623_PM.c(141) : error C2109: Indexerfordert ein Array oder einen Zeigertyp!
+Untitled__31623_PM.c(141) : error C2109: Indexerfordert ein Array oder einen Zeigertyp
 Untitled__31623_PM.c(142) : error C2065: 'local_flag': nichtdeklarierter Bezeichner    
 Untitled__31623_PM.c(143) : error C2065: 'args': nichtdeklarierter Bezeichner          
 Untitled__31623_PM.c(143) : error C2109: Indexerfordert ein Array oder einen Zeigertyp
@@ -329,11 +322,9 @@ Untitled__31623_PM.c(145) : error C2065: 'block_Untitled__31623_PM': nichtdeklar
 Untitled__31623_PM.c(145) : error C2109: Index!erfordert ein Array oder einen Zeigertyp!
 Untitled__31623_PM.c(146) : error C2065: 'blok_Untitled__31623_PM': nichtdeklarierter Bezeichner                               
 Untitled__31623_PM.c(146) : fatal error C1003:Mehr als 100 Fehler gefunden; Kompilierung wird abgebrochen.                     
-NMAKE : fatal error U1077: ""C:\Program Files\!
- Microsoft Visual Studio 10.0\VC\bin\cl.EXE"": R³ckgabe-Code "0x2"                 !!                                              !
+NMAKE : fatal error U1077: ""C:\Program Files\Microsoft Visual Studio 10.0\VC\bin\cl.EXE"": R³ckgabe-Code "0x2"                                   
 Stop.                                         
  
 sorry compiling problem                       
 
-ilib_compile: Error while executing Makelib.ma
-   k.                                       
+ilib_compile: Error while executing Makelib.mak                                    

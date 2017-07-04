@@ -128,23 +128,23 @@ mputl([""
 
 4> jsonc.c
 
-#include<stdio.h>
-#include<stdlib.h>
-#include<string.h>
-#include"C:\\Users\\32914\\Desktop\\cJSON-master\\cJSON.h"
-#include"C:\\Users\\32914\\Desktop\\cJSON-master\\cJSON.c"
-int jsonc(int total_t)
-{
-        cJSON *json = cJSON_CreateObject();
-	cJSON_AddNumberToObject(json, "time",(total_t));
-        char *buf = cJSON_Print(json);
-	FILE *fp = fopen("create.json", "w");
-	fwrite(buf, strlen(buf), 1, fp);
-	free(buf);
-	fclose(fp);
-	cJSON_Delete(json);
-	return 0;
-}
+* #include<stdio.h>
+* #include<stdlib.h>
+* #include<string.h>
+* #include"C:\\Users\\32914\\Desktop\\cJSON-master\\cJSON.h"
+* #include"C:\\Users\\32914\\Desktop\\cJSON-master\\cJSON.c"
+* int jsonc(int total_t)
+* {
+*         cJSON *json = cJSON_CreateObject();
+* 	cJSON_AddNumberToObject(json, "time",(total_t));
+*         char *buf = cJSON_Print(json);
+* 	FILE *fp = fopen("create.json", "w");
+* 	fwrite(buf, strlen(buf), 1, fp);
+* 	free(buf);
+* 	fclose(fp);
+* 	cJSON_Delete(json);
+* 	return 0;
+* }
 
 
 5. Errors
